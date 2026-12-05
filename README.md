@@ -136,6 +136,39 @@ makes v5.237.0 accept `E00401` tags while keeping real Tonies working.
 
 ---
 
+## Where does the audio come from? (FAQ)
+
+**Does this repo include the stories?** No — and it never will. Tonie content is copyrighted
+children's audiobooks; redistributing it would be piracy (and would get this repo taken down).
+What you *can* legally find is **keys, not audio**: the public
+[flipper-zero-tonies](https://github.com/nortakales/flipper-zero-tonies) dumps list each figure's
+UID and its 32-byte auth. An auth is not the audio — it's the ticket that lets a real box fetch
+the audio.
+
+**Does TeddyCloud get the audio for me?** Yes, three ways, and it handles all of them:
+- **Figures you own** — just tap them. TeddyCloud transparently downloads and caches the audio.
+  Nothing to configure.
+- **Your own recordings / MP3s / audiobooks** — `teddycloud --encode`. No cloud, no keys.
+- **Public-dump figures** — [`download_tonies.sh`](tools/download_tonies.sh) fetches them in bulk
+  using the dumps' auths.
+
+**Do I have to pull a key off my box?** For *playing your own figures and your own audio* — no.
+For *downloading from Boxine's servers* (the figure-you-own auto-download, or the bulk
+public-dump download) — yes, you use **your own box's client certificate**, which you already
+have because flashing the box (step 2) gives it to you. TeddyCloud uses it for you; you rarely
+touch it directly.
+
+**Can I just use *your* key?** No, and you don't need to:
+- The **box certificate** is tied to one specific box — ours. Sharing it could get our box
+  banned and lets people impersonate it. You get your own when you flash, so there's no reason
+  to want ours.
+- The **tag auths** (the per-figure keys) are already public in the dumps linked above, so
+  there's nothing for us to hand over.
+
+In short: **keys are public or your own; audio is yours to source.** We ship neither.
+
+---
+
 ## How the key actually works (for the curious)
 
 On every tap the box:
