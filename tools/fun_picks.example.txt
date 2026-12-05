@@ -1,0 +1,16 @@
+# Example picks file for auto_assign.sh
+# Format:  <RUID8>  <any label you like>
+# RUID8 = the content-directory name TeddyCloud created for that story (first 4 rUID bytes,
+# uppercase). Find it in TeddyCloud's web UI under Content, or in data/content/default/.
+# The story's TAF must already be in your library.
+#
+3D9EF029 Bluey
+BD68291F Encanto
+9460E41A Lilo and Stitch
+FF964620 The Lion King
+A7933229 Zootopia
+5791D019 Elsa (Frozen)
+BC60211C Finding Nemo
+19DA881A Lightning McQueen
+4B51811D Monsters Inc
+E2D9FD1B The Incredibles

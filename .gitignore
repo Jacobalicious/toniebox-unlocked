@@ -1,0 +1,17 @@
+# Never commit these — they are box-/account-specific or copyrighted
+*.bin
+*.pem
+*.crt
+*.key
+*_backup*
+*original_ota*
+*patched_ota*
+dumps/
+untrusted/
+*.taf
+__pycache__/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
