@@ -6,6 +6,8 @@ official cloud.
 
 ![demo](media/demo.gif)
 
+🎬 **[Watch the 3¾-minute film explaining how it works](https://github.com/Jacobalicious/toniebox-unlocked/releases/download/film-v1/toniebox-unlocked-film.mp4)**
+
 > ▶ **[Watch the full 90-second walkthrough](media/toniebox-unlocked.mp4)** — the whole thing,
 > from the box blowing apart to the tags playing.
 
